@@ -1,8 +1,8 @@
 # Kurzy ČNB – datová pipeline
 
-[![Pipeline kurzů ČNB](https://github.com/neubauerlukas207-cell/cnb-rates-pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/neubauerlukas207-cell/cnb-rates-pipeline/actions/workflows/pipeline.yml)
+[![Pipeline kurzů ČNB](https://github.com/naubii/cnb-rates-pipeline/actions/workflows/pipeline.yml/badge.svg)](https://github.com/naubii/cnb-rates-pipeline/actions/workflows/pipeline.yml)
 
-**Živě:** <https://neubauerlukas207-cell.github.io/cnb-rates-pipeline/>
+**Živě:** <https://naubii.github.io/cnb-rates-pipeline/>
 
 Automatická pipeline, která **každý pracovní den** stáhne kurzy devizového trhu z České národní banky, zkontroluje kvalitu dat, uloží je do SQLite, spočítá statistiky a publikuje statický dashboard. Vše běží zdarma v GitHub Actions – bez serveru.
 
